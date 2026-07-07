@@ -200,12 +200,6 @@ negative press — chosen to check the agent gives different verdicts and that
 the red-team step behaves differently depending on how strong the underlying
 case actually is.
 
-## 7. AI chat logs
-
-See `/chat-logs` for the full transcript of the AI conversation used while
-building this project, as required by the assignment.
-
----
 
 *This tool is for educational/demo purposes. Its output is not financial
 advice — always verify independently before making real investment decisions.*
